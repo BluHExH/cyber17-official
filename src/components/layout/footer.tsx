@@ -2,7 +2,7 @@ import Link from "next/link";
 import { siteSettings } from "@/data/site";
 
 export function Footer() {
-  const year = new Date().getFullYear();
+  const year = 2026;
 
   return (
     <footer className="border-t border-border bg-surface">
